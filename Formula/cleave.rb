@@ -18,12 +18,12 @@ class Cleave < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/atomdrift-project/cleave/releases/download/v3.2.0/cleave-3.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f13cc458d121fd60910de4d6d56513f29044f0e76bb9be20f841b8487f61671b"
+      url "https://github.com/atomdrift-project/cleave/releases/download/v3.3.0-rc.1/cleave-3.3.0-rc.1-aarch64-apple-darwin.tar.gz"
+      sha256 "52cbd142998022e08a5e7eed6f8096d87ffec5817af0b312f60defee61944f68"
     end
     on_intel do
-      url "https://github.com/atomdrift-project/cleave/releases/download/v3.2.0/cleave-3.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "7cd43aea8352d0a913ad2e41702a808eb195eb0df07dbdac4d131218f7e2959d"
+      url "https://github.com/atomdrift-project/cleave/releases/download/v3.3.0-rc.1/cleave-3.3.0-rc.1-x86_64-apple-darwin.tar.gz"
+      sha256 "7e1f900f739780869982355699c3dc925899df1f1364184bbb3e332d098a95ff"
     end
   end
 
@@ -31,12 +31,12 @@ class Cleave < Formula
   # floor and a libstdc++ dependency; the musl ones are static with no floor.
   on_linux do
     on_arm do
-      url "https://github.com/atomdrift-project/cleave/releases/download/v3.2.0/cleave-3.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "8fb3a503cff7704832eeae17b619a8cdfc3e4cc924171a12b8be3bd4328b0d5f"
+      url "https://github.com/atomdrift-project/cleave/releases/download/v3.3.0-rc.1/cleave-3.3.0-rc.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d8f5eb1f9a3a93ccd64e864b7ea8f0896d1c1664487d90424b93e79c0b3fd7c6"
     end
     on_intel do
-      url "https://github.com/atomdrift-project/cleave/releases/download/v3.2.0/cleave-3.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "264156ee97da785ddaa412f886729f24efb1cb1c5ad4792b04688b1b3bd0f2e6"
+      url "https://github.com/atomdrift-project/cleave/releases/download/v3.3.0-rc.1/cleave-3.3.0-rc.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "db788b8b44995b8818bdffa121f48105d97325651658a6a1271ac0f9ee998352"
     end
   end
 
