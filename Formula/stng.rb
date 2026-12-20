@@ -15,24 +15,24 @@ class Stng < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/atomdrift-project/stng/releases/download/v3.2.0/stng-3.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "bf7f78531b35c63f551cedb99300c787736981da8f57c87966c66b3ff9e7c003"
+      url "https://github.com/atomdrift-project/stng/releases/download/v3.2.1/stng-3.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "25c1ec2285a6d70c6115e584d6e477259d4f46ac9c609335f865075ea0b139c6"
     end
     on_intel do
-      url "https://github.com/atomdrift-project/stng/releases/download/v3.2.0/stng-3.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "d32abf6592b8568061ee9903ff20de11dd4697b248100bd773aa34a4070edb20"
+      url "https://github.com/atomdrift-project/stng/releases/download/v3.2.1/stng-3.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "a8c191c9101639c665a74073448be777150704af2fc9af29bed06ca7b6f25761"
     end
   end
 
   # Static musl binaries avoid host glibc and libstdc++ requirements.
   on_linux do
     on_arm do
-      url "https://github.com/atomdrift-project/stng/releases/download/v3.2.0/stng-3.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "28cee2fbb59df65ee79e23533de1971492695c863e255430d742e6cf8a0ca067"
+      url "https://github.com/atomdrift-project/stng/releases/download/v3.2.1/stng-3.2.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "3c87559b49037a03dc4c8abdc90b707a1daea9dab03a0085ae6c1a8131c76c8a"
     end
     on_intel do
-      url "https://github.com/atomdrift-project/stng/releases/download/v3.2.0/stng-3.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "14c7abb5c5e96513381637ca41dd82e3f5901947fd979e3dd55a3639e45b170c"
+      url "https://github.com/atomdrift-project/stng/releases/download/v3.2.1/stng-3.2.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "cee455db5c14b4c898f204e6ff83cfb4b10cf8a357d1624c9e2a6f747f92db19"
     end
   end
 
