@@ -3,8 +3,8 @@ class Filefacts < Formula
   homepage "https://github.com/atomdrift-project/filefacts"
 
   url "https://github.com/atomdrift-project/filefacts.git",
-      tag:      "v3.3.0",
-      revision: "f7624ab9ca8d393a2448e3271972e59a933efe37"
+      tag:      "v3.4.0",
+      revision: "ae5637a11a15023292a4c114b08598dba27a7b9e"
   license "Apache-2.0"
   head "https://github.com/atomdrift-project/filefacts.git", branch: "main"
 
