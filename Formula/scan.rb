@@ -11,7 +11,6 @@ class Scan < Formula
 
   # cleave is linked into atomscan as a library crate, so the cleave CLI is not
   # required -- but the analyzers it embeds still shell out to these tools.
-  depends_on "rizin" => :recommended
   # Upstream 7-Zip (`7zz`), not `p7zip`: p7zip's `7z` has no APFS handler, so
   # .dmg contents go unscanned. cleave prefers `7zz` and falls back to `7z`.
   depends_on "sevenzip" => :recommended

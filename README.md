@@ -61,18 +61,15 @@ and tests the binary formulas on macOS and Linux.
 
 ## Recommended extraction tools
 
-`cleave` shells out to these for deeper analysis; they are `:recommended`, so
-a normal install pulls them in:
+Homebrew installs `sevenzip` and `upx` by default with `cleave`, `scan`,
+`isomer`, and `hood`. You can also install them directly.
 
 ```bash
-brew install sevenzip rizin upx
+brew install sevenzip upx
 ```
 
-Use `sevenzip` (binary `7zz`), not `p7zip` — p7zip's `7z` cannot read APFS,
-so `.dmg` contents go unscanned.
-
-`scan`, `isomer`, and `hood` use the same extraction tools. `stng` and
-`filefacts` recommend `rizin` for deeper binary analysis.
+Use `sevenzip` (binary `7zz`) to scan APFS `.dmg` contents. The `7z` binary
+from `p7zip` lacks APFS support.
 
 ## Documentation
 

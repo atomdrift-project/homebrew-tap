@@ -148,15 +148,16 @@ class UpgradeTests(unittest.TestCase):
             self.assertIn(f'sha256 "{digest}"', updated)
 
     def test_conversion_moves_rust_to_head_and_preserves_runtime_dependencies(self):
-        path = Path("filefacts.rb")
-        source = (FIXTURES / "filefacts.rb").read_text()
+        path = Path("hood.rb")
+        source = (FIXTURES / path).read_text()
         sums = {asset: "a" * 64 for asset in asset_names(path, self.tag)}
-        updated = upgrade.upgrade(source, path, "atomdrift-project/filefacts", self.tag, sums)
+        updated = upgrade.upgrade(source, path, "atomdrift-project/hood", self.tag, sums)
         self.assertEqual(len(list(URL_RE.finditer(updated))), 4)
         self.assertNotIn("revision:", updated)
-        self.assertIn('head do\n    url "https://github.com/atomdrift-project/filefacts.git", branch: "main"\n\n    depends_on "rust" => :build\n  end', updated)
-        self.assertIn('bin.install "filefacts"', updated)
-        self.assertIn('depends_on "rizin" => :recommended', updated)
+        self.assertIn('head do\n    url "https://github.com/atomdrift-project/hood.git", branch: "main"\n\n    depends_on "rust" => :build\n  end', updated)
+        self.assertIn('bin.install "hood"', updated)
+        self.assertIn('depends_on "sevenzip" => :recommended', updated)
+        self.assertIn('depends_on "upx" => :recommended', updated)
 
     def test_same_version_conversion_bumps_revision_and_next_version_resets_it(self):
         path = Path("filefacts.rb")

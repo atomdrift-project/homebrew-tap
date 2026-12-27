@@ -10,9 +10,6 @@ class Stng < Formula
     depends_on "rust" => :build
   end
 
-  # Optional disassembler integration enables deeper extraction and --xorscan.
-  depends_on "rizin" => :recommended
-
   on_macos do
     on_arm do
       url "https://github.com/atomdrift-project/stng/releases/download/v3.2.1/stng-3.2.1-aarch64-apple-darwin.tar.gz"
