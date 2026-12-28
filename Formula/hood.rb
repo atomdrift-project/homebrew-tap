@@ -19,24 +19,24 @@ class Hood < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/atomdrift-project/hood/releases/download/v0.3.0/hood-0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "4a82e12b707a6f52fed0c02d6a6138961648607dcd79b6fde6d982a170bd533e"
+      url "https://github.com/atomdrift-project/hood/releases/download/v1.3.0/hood-1.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "271d21f662f14a89e940ce2d0b1e2dd1966c697254c4035738decd6876553767"
     end
     on_intel do
-      url "https://github.com/atomdrift-project/hood/releases/download/v0.3.0/hood-0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "50f9ee4596a1d171ecbad57e3458a401118bdc506dc64453ed06f72529a6e14c"
+      url "https://github.com/atomdrift-project/hood/releases/download/v1.3.0/hood-1.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "280596c15430ec800250abfb910d28f499553001cfa7c81f563a712f0c987a5f"
     end
   end
 
   # Static musl binaries avoid host glibc and libstdc++ requirements.
   on_linux do
     on_arm do
-      url "https://github.com/atomdrift-project/hood/releases/download/v0.3.0/hood-0.3.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "147f7e6ad3ad3adf803f1038f8f4e3561dd7e68b1642cd0d6949ef1c7f3559fe"
+      url "https://github.com/atomdrift-project/hood/releases/download/v1.3.0/hood-1.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c8cdd687a9f03655004790688621b2ff7ba16098b0301c823119be6cb5db6b5f"
     end
     on_intel do
-      url "https://github.com/atomdrift-project/hood/releases/download/v0.3.0/hood-0.3.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "9d4ae6f595f64e39745209be5c391da7ad4c8abcb5db4bbc3ffc00de43aa355c"
+      url "https://github.com/atomdrift-project/hood/releases/download/v1.3.0/hood-1.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "58b7d9baacada59a650ff17b2589e86de5cf5684b2073e6de86a4df0fbc153cf"
     end
   end
 
