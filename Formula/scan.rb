@@ -18,12 +18,12 @@ class Scan < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/atomdrift-project/scan/releases/download/v3.4.2/atomscan-3.4.2-aarch64-apple-darwin.tar.gz"
-      sha256 "ed224de75542b4e3add6dd6f38a615d8ec4b18e321e9a3fbb05ceee4cca8ef4c"
+      url "https://github.com/atomdrift-project/scan/releases/download/v3.5.0/atomscan-3.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "9e498e4810cc8bba0f663c73e170e61db672d879ee412a6c57b69c8e0aa747a1"
     end
     on_intel do
-      url "https://github.com/atomdrift-project/scan/releases/download/v3.4.2/atomscan-3.4.2-x86_64-apple-darwin.tar.gz"
-      sha256 "7e53cc07340ed9304a1fb262af5a386080bfb2cd49ca4293c9a14c3d7ff8d2d2"
+      url "https://github.com/atomdrift-project/scan/releases/download/v3.5.0/atomscan-3.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "0b943a86e3a76b5f6fa0fa6c6eb040ee0e66ad242ce9ffef2b79a68cf663d3ad"
     end
   end
 
@@ -38,12 +38,12 @@ class Scan < Formula
   # installs these same musl targets on Linux runners.
   on_linux do
     on_arm do
-      url "https://github.com/atomdrift-project/scan/releases/download/v3.4.2/atomscan-3.4.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b49421c64023a8d97ee196a719d5856793496aa3f82715c184663ec43cef723c"
+      url "https://github.com/atomdrift-project/scan/releases/download/v3.5.0/atomscan-3.5.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "5c738068d42d250f3c31c7efcf7bfc4ada7bd4518f3435691c4becba752a07e5"
     end
     on_intel do
-      url "https://github.com/atomdrift-project/scan/releases/download/v3.4.2/atomscan-3.4.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "6f4572f882aa427564c837f25a21f7cf2902a29022a46c386a426e7a138db49f"
+      url "https://github.com/atomdrift-project/scan/releases/download/v3.5.0/atomscan-3.5.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "78acdf5e9f7cbe3ffe348359b1c62ea488c080e30d2bac4e2e85d9b5941bcd98"
     end
   end
 
